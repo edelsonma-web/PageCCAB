@@ -1,0 +1,258 @@
+:root{
+  --cultura-1: #BC9C82;
+  --cultura-2: #FBE3D2;
+  --muted: #5b5b5b;
+  --dark: #222;
+  --bg: #fff;
+  --container: 1100px;
+  --radius: 12px;
+  --shadow: 0 6px 20px rgba(0,0,0,0.08);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  color:var(--dark);
+  background:linear-gradient(180deg,var(--cultura-2), #fff 35%);
+  line-height:1.55;
+}
+
+/* Container */
+.container{
+  width:90%;
+  max-width:var(--container);
+  margin:0 auto;
+  padding:2rem 0;
+}
+
+/* NAV */
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:1rem 0;
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:1rem;
+}
+.nav-links a{
+  text-decoration:none;
+  color:var(--muted);
+}
+.nav-links a:hover{
+  color:var(--dark);
+}
+
+.nav-toggle{display:none}
+
+/* HERO */
+.hero{
+  display:flex;
+  gap:2rem;
+  align-items:center;
+  padding:2rem 0 3rem;
+}
+.hero-left{flex:1}
+.hero h1 span{color:var(--cultura-1)}
+.hero-image img{
+  width:520px;
+  max-width:100%;
+  border-radius:16px;
+  box-shadow:var(--shadow);
+}
+.btn{
+  display:inline-block;
+  padding:0.6rem 1rem;
+  background:#fff;
+  text-decoration:none;
+  border-radius:10px;
+  box-shadow:var(--shadow);
+}
+.btn-primary{
+  background:var(--cultura-1);
+  color:#fff;
+}
+.btn-sm{
+  display:inline-block;
+  padding:0.4rem 0.7rem;
+  border-radius:8px;
+  background:var(--cultura-1);
+  color:white;
+}
+
+/* Sections */
+.section{
+  padding:3rem 0;
+}
+.section.alternate{
+  background:rgba(0,0,0,0.03);
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+}
+.about-photo img{
+  width:100%;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+
+/* Events */
+.events-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.4rem;
+}
+.event{
+  background:white;
+  padding:1rem;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+.event img{
+  width:100%;
+  border-radius:10px;
+  height:180px;
+  object-fit:cover;
+}
+
+/* Workshops */
+.reserve-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.4rem;
+}
+.reserve-card{
+  background:white;
+  padding:1rem;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+.reserve-card img{
+  width:100%;
+  border-radius:10px;
+  height:180px;
+  object-fit:cover;
+}
+
+/* Menu */
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.4rem;
+}
+.menu-item{
+  background:white;
+  padding:1rem;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+.menu-item img{
+  width:100%;
+  border-radius:10px;
+  height:180px;
+  object-fit:cover;
+}
+
+/* MERCH */
+.merch-category-title{
+  margin-top:2.5rem;
+  font-size:1.4rem;
+  font-weight:700;
+}
+.merch-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:1.4rem;
+  margin-top:1rem;
+}
+.merch-item{
+  background:white;
+  padding:1rem;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+.merch-item img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* CREATORS */
+.creators-section{
+  margin-top:4rem;
+  padding:2rem;
+  background:var(--cultura-2);
+  border-radius:16px;
+}
+.creators-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+}
+.creator-photo img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+/* Contact */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+}
+.contact-grid iframe{
+  width:100%;
+  height:260px;
+  border:0;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+}
+
+/* FOOTER */
+.site-footer{
+  background:white;
+  border-top:1px solid #eee;
+  padding:2rem 0;
+  text-align:center;
+}
+.btn-footer{
+  background:var(--cultura-1);
+  color:white;
+  padding:0.5rem 1rem;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .about-grid,
+  .creators-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+  .nav-toggle{
+    display:block;
+  }
+  .nav-links{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    right:1rem;
+    top:60px;
+    background:white;
+    padding:1rem;
+    box-shadow:var(--shadow);
+    border-radius:10px;
+  }
+}
